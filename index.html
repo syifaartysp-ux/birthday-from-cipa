@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Ka Adit 🤍</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ========================= -->
+    <!-- Background -->
+    <!-- ========================= -->
+
+    <canvas id="stars"></canvas>
+    <canvas id="fireworks"></canvas>
+
+    <div class="gradient"></div>
+
+    <div class="blur blur1"></div>
+    <div class="blur blur2"></div>
+    <div class="blur blur3"></div>
+
+    <div id="floatingContainer"></div>
+
+    <!-- ========================= -->
+    <!-- Opening -->
+    <!-- ========================= -->
+
+    <section id="opening">
+
+        <div class="opening-card">
+
+            <div class="moon">
+                🌙
+            </div>
+
+            <span class="mini-title">
+                A Special Gift For You
+            </span>
+
+            <h1>
+                Happy Birthday
+                <br>
+                Ka Adit 🤍
+            </h1>
+
+            <p>
+
+                Sebelum hari ini berakhir...
+
+                <br><br>
+
+                Ada seseorang yang ingin
+                memberikan hadiah kecil.
+
+                <br><br>
+
+                Semoga setelah membuka ini,
+                kamu bisa tersenyum walau hanya sebentar.
+
+            </p>
+
+            <button id="startBtn">
+
+                ✨ Buka Hadiah
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- HOME -->
+    <!-- ========================= -->
+
+    <section id="home">
+
+        <div class="glass">
+
+            <div class="hero-icon">
+
+                🎂
+
+            </div>
+
+            <h1>
+
+                Happy Birthday
+
+                <br>
+
+                Ka Adit
+
+            </h1>
+
+            <p>
+
+                Hari ini bukan sekadar bertambah usia.
+
+                <br><br>
+
+                Semoga juga bertambah bahagia,
+                bertambah sehat,
+                dipermudah semua urusannya,
+                dan semua impian baikmu
+                perlahan menjadi nyata.
+
+            </p>
+
+            <div class="divider"></div>
+
+            <div class="envelope" id="envelope">
+
+                <div class="back"></div>
+
+                <div class="letter">
+
+                    💌
+
+                </div>
+
+                <div class="top"></div>
+
+                <div class="front"></div>
+
+            </div>
+
+            <span class="tap-text">
+
+                Klik amplopnya ya 🤍
+
+            </span>
+
+        </div>
+
+    </section>
+
+        <!-- ========================= -->
+    <!-- LETTER -->
+    <!-- ========================= -->
+
+    <section id="letterPage">
+
+        <div class="letter-card">
+
+            <button id="backBtn">
+
+                ⬅ Kembali
+
+            </button>
+
+            <h2>
+
+                Untuk Ka Adit 🤍
+
+            </h2>
+
+            <div id="typing"></div>
+
+            <button id="nextBtn">
+
+                Lanjut 🤍
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+<!-- ENDING PAGE -->
+<!-- ========================= -->
+
+<section id="endingPage">
+
+    <div class="glass ending-card">
+
+        <div class="birthday-icon">
+
+            🎉
+
+        </div>
+
+        <h1>
+
+            Happy Birthday
+            <br>
+            Ka Adit 🤍
+
+        </h1>
+
+        <p>
+
+            Selamat bertambah usia.
+
+            <br><br>
+
+            Semoga setiap langkahmu dipenuhi
+            kebahagiaan.
+
+            <br><br>
+
+            Semoga kesehatan,
+            rezeki,
+            dan semua doa baikmu
+            selalu menyertai.
+
+            <br><br>
+
+            Jangan lupa menikmati hari ini.
+
+            Karena hari ini adalah harimu.
+
+        </p>
+
+        <div class="ending-hearts">
+
+            🤍 💖 🤍 💖 🤍
+
+        </div>
+
+        <button id="replyPageBtn">
+
+            💌 Tulis Pesan Untukku
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- REPLY PAGE -->
+<!-- ========================= -->
+
+<section id="replyPage">
+
+    <div class="glass reply-card">
+
+        <div class="reply-icon">
+
+            💌
+
+        </div>
+
+        <h2>
+
+            Tulis Pesan Untukku 🤍
+
+        </h2>
+
+        <p>
+
+            Kalau Ka Adit berkenan,
+
+            <br><br>
+
+            Boleh nggak ninggalin
+            satu pesan atau kesan
+            setelah membuka website ini?
+
+            <br><br>
+
+            Apa pun yang Ka Adit tulis,
+            pasti akan sangat berarti buat aku.
+
+        </p>
+
+        <textarea
+            id="replyText"
+            placeholder="Tulis pesanmu di sini..."></textarea>
+
+        <div class="reply-buttons">
+
+            <button id="sendBtn">
+
+                ❤️ Kirim Pesan
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- THANK YOU PAGE -->
+<!-- ========================= -->
+
+<section id="thankyouPage">
+
+    <div class="glass thanks-card">
+
+        <div class="thanks-icon">
+
+            🤍
+
+        </div>
+
+        <h1>
+
+            Terima Kasih
+
+        </h1>
+
+        <p>
+
+            Terima kasih yaa
+            sudah meluangkan waktu
+            untuk membuka website sederhana ini.
+
+            <br><br>
+
+            Semoga sedikit kejutan ini
+            bisa membuat hari ulang tahunmu
+            menjadi lebih berkesan.
+
+            <br><br>
+
+            Sekali lagi...
+
+            <br><br>
+
+            Happy Birthday,
+            Ka Adit. 🤍🎂
+
+        </p>
+
+        <button id="restartBtn">
+
+            🌙 Lihat Dari Awal
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- Decorative Elements -->
+<!-- ========================= -->
+
+<div id="sakuraContainer"></div>
+
+<div id="sparkleContainer"></div>
+
+<div id="floatingHearts"></div>
+
+<script type="module" src="birthday.js"></script>
+
+</body>
+</html>
