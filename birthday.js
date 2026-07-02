@@ -172,19 +172,29 @@ replyPageBtn.addEventListener("click",()=>{
 // REPLY → THANK YOU
 // =========================
 
-sendBtn.addEventListener("click",()=>{
+sendBtn.addEventListener("click", async () => {
 
-    if(replyText.value.trim()==""){
-
+    if (replyText.value.trim() == "") {
         alert("Tulis pesan dulu yaa 🤍");
-
         return;
-
     }
 
-    replyPage.style.display = "none";
+    try {
 
-    thankyouPage.style.display = "flex";
+        await addDoc(collection(db, "pesan"), {
+            pesan: replyText.value,
+            waktu: serverTimestamp()
+        });
+
+        replyPage.style.display = "none";
+        thankyouPage.style.display = "flex";
+
+    } catch (error) {
+
+        console.error(error);
+        alert("Pesan gagal dikirim 😢");
+
+    }
 
 });
 
@@ -363,4 +373,5 @@ setInterval(createSakura,1500);
 // =========================
 
 console.log("Happy Birthday Website Loaded 🤍");
+
 
